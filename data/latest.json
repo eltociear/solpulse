@@ -1,151 +1,151 @@
 {
-  "generated_at": "2026-12-05T12:26:24.422762+00:00",
+  "generated_at": "2026-12-05T20:48:33.216223+00:00",
   "network": {
-    "epoch": 1105,
-    "absolute_slot": 477776485,
-    "block_height": 455786643,
-    "epoch_progress_pct": 96.41,
-    "slots_remaining": 15515,
-    "tps": 2372.5,
+    "epoch": 1106,
+    "absolute_slot": 477917378,
+    "block_height": 455927224,
+    "epoch_progress_pct": 29.02,
+    "slots_remaining": 306622,
+    "tps": 1680.1,
     "avg_slot_time_s": 0.214,
     "health": "ok"
   },
   "validators": {
-    "active": 639,
-    "delinquent": 34,
-    "delinquency_pct": 5.05,
-    "total_active_stake_sol": 420103658.0,
+    "active": 638,
+    "delinquent": 36,
+    "delinquency_pct": 5.34,
+    "total_active_stake_sol": 415871088.0,
     "nakamoto_coefficient": 18,
-    "top10_stake_share_pct": 24.69,
+    "top10_stake_share_pct": 24.77,
     "top_validators": [
       {
         "vote_pubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
-        "stake_sol": 16534505.0,
+        "stake_sol": 16348281.0,
         "commission": 0
       },
       {
         "vote_pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
-        "stake_sol": 15961737.0,
+        "stake_sol": 16113945.0,
         "commission": 7
       },
       {
         "vote_pubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
-        "stake_sol": 11618887.0,
+        "stake_sol": 11313499.0,
         "commission": 0
       },
       {
         "vote_pubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
-        "stake_sol": 10148858.0,
+        "stake_sol": 10150719.0,
         "commission": 0
       },
       {
         "vote_pubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
-        "stake_sol": 9955170.0,
+        "stake_sol": 10001630.0,
         "commission": 10
       },
       {
         "vote_pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
-        "stake_sol": 9122522.0,
+        "stake_sol": 9016646.0,
         "commission": 7
       },
       {
         "vote_pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
-        "stake_sol": 8883102.0,
+        "stake_sol": 8863798.0,
         "commission": 5
       },
       {
         "vote_pubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
-        "stake_sol": 8082522.0,
+        "stake_sol": 7924552.0,
         "commission": 7
       },
       {
         "vote_pubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
-        "stake_sol": 6950725.0,
+        "stake_sol": 6929095.0,
         "commission": 0
       },
       {
-        "vote_pubkey": "CvSb7wdQAFpHuSpTYTJnX5SYH4hCfQ9VuGnqrKaKwycB",
-        "stake_sol": 6473754.0,
+        "vote_pubkey": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
+        "stake_sol": 6367830.0,
         "commission": 5
       }
     ]
   },
   "economics": {
-    "sol_price_usd": 55.56,
-    "sol_price_24h_change_pct": -16.58,
-    "sol_market_cap_usd": 32945078937,
-    "sol_volume_24h_usd": 10310412579,
+    "sol_price_usd": 56.34,
+    "sol_price_24h_change_pct": -8.24,
+    "sol_market_cap_usd": 33311807683,
+    "sol_volume_24h_usd": 10612860937,
     "ath_usd": 293.31,
-    "total_supply_sol": 638710215.0,
-    "circulating_supply_sol": 593002321.0,
-    "staking_ratio_pct": 70.8
+    "total_supply_sol": 638771062.0,
+    "circulating_supply_sol": 593057142.0,
+    "staking_ratio_pct": 70.1
   },
   "ecosystem": {
-    "tvl_usd": 4022873165.0,
+    "tvl_usd": 3934956899.0,
     "top_protocols": [
       {
         "name": "Maple",
         "category": "Lending",
-        "tvl_usd": 1508944381.0,
-        "change_1d_pct": -9.47
+        "tvl_usd": 1530955178.0,
+        "change_1d_pct": -5.71
       },
       {
         "name": "Kamino Lend",
         "category": "Lending",
-        "tvl_usd": 986644395.0,
-        "change_1d_pct": -7.4
+        "tvl_usd": 976207046.0,
+        "change_1d_pct": -6.2
       },
       {
         "name": "Jupiter Lend",
         "category": "Lending",
-        "tvl_usd": 865703162.0,
-        "change_1d_pct": -5.5
+        "tvl_usd": 856517995.0,
+        "change_1d_pct": -3.64
       },
       {
         "name": "Sanctum Validator LSTs",
         "category": "Liquid Staking",
-        "tvl_usd": 783441667.0,
-        "change_1d_pct": -32.1
+        "tvl_usd": 772650823.0,
+        "change_1d_pct": -27.64
       },
       {
         "name": "Raydium AMM",
         "category": "Dexs",
-        "tvl_usd": 646871912.0,
-        "change_1d_pct": -13.01
+        "tvl_usd": 639216436.0,
+        "change_1d_pct": -12.83
       },
       {
         "name": "Jito Liquid Staking",
         "category": "Liquid Staking",
-        "tvl_usd": 568292360.0,
-        "change_1d_pct": -16.01
+        "tvl_usd": 558597677.0,
+        "change_1d_pct": -11.05
       },
       {
         "name": "Binance Staked SOL",
         "category": "Liquid Staking",
-        "tvl_usd": 513373803.0,
-        "change_1d_pct": -18.42
+        "tvl_usd": 513920150.0,
+        "change_1d_pct": -11.55
       },
       {
         "name": "Jupiter Perpetual Exchange",
         "category": "Derivatives",
-        "tvl_usd": 493774693.0,
-        "change_1d_pct": -10.7
+        "tvl_usd": 483729665.0,
+        "change_1d_pct": -8.73
       },
       {
         "name": "Sentora Curator",
         "category": "Risk Curators",
-        "tvl_usd": 348635023.0,
-        "change_1d_pct": -4.67
+        "tvl_usd": 347877008.0,
+        "change_1d_pct": -4.33
       },
       {
         "name": "Jupiter Staked SOL",
         "category": "Liquid Staking",
-        "tvl_usd": 260898691.0,
-        "change_1d_pct": -20.07
+        "tvl_usd": 261141923.0,
+        "change_1d_pct": -10.21
       }
     ],
-    "stablecoin_mcap_usd": 11923749107.0,
-    "dex_volume_24h_usd": 2369211063.0
+    "stablecoin_mcap_usd": 11858381555.0,
+    "dex_volume_24h_usd": 2356731886.0
   },
   "upcoming": [
     {
@@ -166,9 +166,14 @@
   ],
   "anomalies": [
     {
+      "metric": "TPS",
+      "severity": "medium",
+      "message": "TPS dropped -29% (2372 -> 1680)"
+    },
+    {
       "metric": "SOL_price",
       "severity": "medium",
-      "message": "SOL moved -16.6% in 24h to $55.56"
+      "message": "SOL moved -8.2% in 24h to $56.34"
     }
   ]
 }
