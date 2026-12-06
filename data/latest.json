@@ -1,151 +1,151 @@
 {
-  "generated_at": "2026-12-06T10:42:31.120814+00:00",
+  "generated_at": "2026-12-06T19:03:24.876944+00:00",
   "network": {
-    "epoch": 1106,
-    "absolute_slot": 478151965,
-    "block_height": 456161166,
-    "epoch_progress_pct": 83.33,
-    "slots_remaining": 72035,
-    "tps": 1425.2,
+    "epoch": 1107,
+    "absolute_slot": 478292574,
+    "block_height": 456301695,
+    "epoch_progress_pct": 15.87,
+    "slots_remaining": 363426,
+    "tps": 1945.6,
     "avg_slot_time_s": 0.212,
     "health": "ok"
   },
   "validators": {
-    "active": 639,
-    "delinquent": 35,
-    "delinquency_pct": 5.19,
-    "total_active_stake_sol": 415871543.0,
+    "active": 640,
+    "delinquent": 34,
+    "delinquency_pct": 5.04,
+    "total_active_stake_sol": 415462023.0,
     "nakamoto_coefficient": 18,
-    "top10_stake_share_pct": 24.77,
+    "top10_stake_share_pct": 24.79,
     "top_validators": [
       {
         "vote_pubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
-        "stake_sol": 16348281.0,
+        "stake_sol": 16274084.0,
         "commission": 0
       },
       {
         "vote_pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
-        "stake_sol": 16113945.0,
+        "stake_sol": 16122930.0,
         "commission": 7
       },
       {
         "vote_pubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
-        "stake_sol": 11313499.0,
+        "stake_sol": 11313098.0,
         "commission": 0
       },
       {
         "vote_pubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
-        "stake_sol": 10150719.0,
+        "stake_sol": 10151958.0,
         "commission": 0
       },
       {
         "vote_pubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
-        "stake_sol": 10001630.0,
+        "stake_sol": 10030194.0,
         "commission": 10
       },
       {
         "vote_pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
-        "stake_sol": 9016646.0,
+        "stake_sol": 9023172.0,
         "commission": 7
       },
       {
         "vote_pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
-        "stake_sol": 8863798.0,
+        "stake_sol": 8846835.0,
         "commission": 5
       },
       {
         "vote_pubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
-        "stake_sol": 7924552.0,
+        "stake_sol": 7926475.0,
         "commission": 7
       },
       {
         "vote_pubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
-        "stake_sol": 6929095.0,
+        "stake_sol": 6930094.0,
         "commission": 0
       },
       {
         "vote_pubkey": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
-        "stake_sol": 6367830.0,
+        "stake_sol": 6389601.0,
         "commission": 5
       }
     ]
   },
   "economics": {
-    "sol_price_usd": 59.9,
-    "sol_price_24h_change_pct": 4.75,
-    "sol_market_cap_usd": 35518038404,
-    "sol_volume_24h_usd": 6190450781,
+    "sol_price_usd": 61.71,
+    "sol_price_24h_change_pct": 10.37,
+    "sol_market_cap_usd": 36598248412,
+    "sol_volume_24h_usd": 4721655835,
     "ath_usd": 293.31,
-    "total_supply_sol": 638770852.0,
-    "circulating_supply_sol": 593056931.0,
-    "staking_ratio_pct": 70.1
+    "total_supply_sol": 638831608.0,
+    "circulating_supply_sol": 593111848.0,
+    "staking_ratio_pct": 70.0
   },
   "ecosystem": {
-    "tvl_usd": 4061083816.0,
+    "tvl_usd": 4195890934.0,
     "top_protocols": [
       {
         "name": "Maple",
         "category": "Lending",
-        "tvl_usd": 1486748701.0,
-        "change_1d_pct": -3.18
+        "tvl_usd": 1533868616.0,
+        "change_1d_pct": -0.83
       },
       {
         "name": "Kamino Lend",
         "category": "Lending",
-        "tvl_usd": 986041144.0,
-        "change_1d_pct": -1.01
+        "tvl_usd": 1010242877.0,
+        "change_1d_pct": 3.96
       },
       {
         "name": "Jupiter Lend",
         "category": "Lending",
-        "tvl_usd": 871751362.0,
-        "change_1d_pct": 0.67
+        "tvl_usd": 893262425.0,
+        "change_1d_pct": 4.8
       },
       {
         "name": "Sanctum Validator LSTs",
         "category": "Liquid Staking",
-        "tvl_usd": 819415367.0,
-        "change_1d_pct": 2.04
+        "tvl_usd": 856246902.0,
+        "change_1d_pct": 9.0
       },
       {
         "name": "Raydium AMM",
         "category": "Dexs",
-        "tvl_usd": 658502051.0,
-        "change_1d_pct": 2.77
+        "tvl_usd": 698797932.0,
+        "change_1d_pct": 13.42
       },
       {
         "name": "Jito Liquid Staking",
         "category": "Liquid Staking",
-        "tvl_usd": 592923737.0,
-        "change_1d_pct": 2.73
+        "tvl_usd": 618729364.0,
+        "change_1d_pct": 8.98
       },
       {
         "name": "Binance Staked SOL",
         "category": "Liquid Staking",
-        "tvl_usd": 538263847.0,
-        "change_1d_pct": 1.48
+        "tvl_usd": 566827483.0,
+        "change_1d_pct": 9.6
       },
       {
         "name": "Jupiter Perpetual Exchange",
         "category": "Derivatives",
-        "tvl_usd": 503878604.0,
-        "change_1d_pct": 1.38
+        "tvl_usd": 519156356.0,
+        "change_1d_pct": 5.57
       },
       {
         "name": "Sentora Curator",
         "category": "Risk Curators",
-        "tvl_usd": 347469558.0,
-        "change_1d_pct": -0.53
+        "tvl_usd": 347561689.0,
+        "change_1d_pct": 1.27
       },
       {
         "name": "Jupiter Staked SOL",
         "category": "Liquid Staking",
-        "tvl_usd": 277249226.0,
-        "change_1d_pct": 2.95
+        "tvl_usd": 291687427.0,
+        "change_1d_pct": 13.23
       }
     ],
-    "stablecoin_mcap_usd": 11764817229.0,
-    "dex_volume_24h_usd": 2245393483.0
+    "stablecoin_mcap_usd": 11861243283.0,
+    "dex_volume_24h_usd": 2229386375.0
   },
   "upcoming": [
     {
@@ -164,5 +164,16 @@
       "status": "mainnet rollout ongoing"
     }
   ],
-  "anomalies": []
+  "anomalies": [
+    {
+      "metric": "TPS",
+      "severity": "medium",
+      "message": "TPS spiked +37% (1425 -> 1946)"
+    },
+    {
+      "metric": "SOL_price",
+      "severity": "medium",
+      "message": "SOL moved +10.4% in 24h to $61.71"
+    }
+  ]
 }
