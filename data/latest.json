@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-11T04:09:49.391005+00:00",
+  "generated_at": "2026-12-11T21:13:43.480204+00:00",
   "network": {
     "epoch": 1111,
-    "absolute_slot": 480062858,
-    "block_height": 458070615,
-    "epoch_progress_pct": 25.66,
-    "slots_remaining": 321142,
-    "tps": 1445.3,
+    "absolute_slot": 480349074,
+    "block_height": 458356564,
+    "epoch_progress_pct": 91.92,
+    "slots_remaining": 34926,
+    "tps": 2559.4,
     "avg_slot_time_s": 0.215,
     "health": "ok"
   },
   "validators": {
-    "active": 637,
-    "delinquent": 41,
-    "delinquency_pct": 6.05,
-    "total_active_stake_sol": 412083653.0,
+    "active": 636,
+    "delinquent": 42,
+    "delinquency_pct": 6.19,
+    "total_active_stake_sol": 412083508.0,
     "nakamoto_coefficient": 18,
     "top10_stake_share_pct": 25.11,
     "top_validators": [
@@ -71,81 +71,81 @@
     ]
   },
   "economics": {
-    "sol_price_usd": 57.94,
-    "sol_price_24h_change_pct": -4.68,
-    "sol_market_cap_usd": 34424072615,
-    "sol_volume_24h_usd": 2514804831,
+    "sol_price_usd": 56.38,
+    "sol_price_24h_change_pct": -4.12,
+    "sol_market_cap_usd": 33497623171,
+    "sol_volume_24h_usd": 2851972501,
     "ath_usd": 293.31,
-    "total_supply_sol": 639073670.0,
-    "circulating_supply_sol": 594180837.0,
+    "total_supply_sol": 639073382.0,
+    "circulating_supply_sol": 594180549.0,
     "staking_ratio_pct": 69.4
   },
   "ecosystem": {
-    "tvl_usd": 4052932051.0,
+    "tvl_usd": 3997443549.0,
     "top_protocols": [
       {
         "name": "Maple",
         "category": "Lending",
-        "tvl_usd": 1804495921.0,
-        "change_1d_pct": -2.89
+        "tvl_usd": 1802399759.0,
+        "change_1d_pct": -1.44
       },
       {
         "name": "Kamino Lend",
         "category": "Lending",
-        "tvl_usd": 918389971.0,
-        "change_1d_pct": -9.93
+        "tvl_usd": 909192500.0,
+        "change_1d_pct": -2.14
       },
       {
         "name": "Jupiter Lend",
         "category": "Lending",
-        "tvl_usd": 882125037.0,
-        "change_1d_pct": -2.06
+        "tvl_usd": 873239459.0,
+        "change_1d_pct": -1.63
       },
       {
         "name": "Sanctum Validator LSTs",
         "category": "Liquid Staking",
-        "tvl_usd": 753337359.0,
-        "change_1d_pct": -4.81
+        "tvl_usd": 731889401.0,
+        "change_1d_pct": -5.08
       },
       {
         "name": "Raydium AMM",
         "category": "Dexs",
-        "tvl_usd": 655165179.0,
-        "change_1d_pct": -5.02
+        "tvl_usd": 645158154.0,
+        "change_1d_pct": -4.0
       },
       {
         "name": "Jito Liquid Staking",
         "category": "Liquid Staking",
-        "tvl_usd": 580375492.0,
-        "change_1d_pct": -5.0
-      },
-      {
-        "name": "Binance Staked SOL",
-        "category": "Liquid Staking",
-        "tvl_usd": 518407964.0,
-        "change_1d_pct": -5.36
+        "tvl_usd": 564069411.0,
+        "change_1d_pct": -4.87
       },
       {
         "name": "Jupiter Perpetual Exchange",
         "category": "Derivatives",
-        "tvl_usd": 509167189.0,
-        "change_1d_pct": -3.99
+        "tvl_usd": 502001922.0,
+        "change_1d_pct": -2.89
+      },
+      {
+        "name": "Binance Staked SOL",
+        "category": "Liquid Staking",
+        "tvl_usd": 501408045.0,
+        "change_1d_pct": -5.06
       },
       {
         "name": "Sentora Curator",
         "category": "Risk Curators",
-        "tvl_usd": 352322108.0,
-        "change_1d_pct": 0.8
+        "tvl_usd": 353008607.0,
+        "change_1d_pct": 0.21
       },
       {
         "name": "Jupiter Staked SOL",
         "category": "Liquid Staking",
-        "tvl_usd": 277369307.0,
-        "change_1d_pct": -4.02
+        "tvl_usd": 268369747.0,
+        "change_1d_pct": -5.1
       }
     ],
-    "stablecoin_mcap_usd": 12832580755.0,
-    "dex_volume_24h_usd": 1160867844.0
+    "stablecoin_mcap_usd": 12849294237.0,
+    "dex_volume_24h_usd": 1106304857.0
   },
   "upcoming": [
     {
@@ -167,8 +167,8 @@
   "anomalies": [
     {
       "metric": "TPS",
-      "severity": "medium",
-      "message": "TPS spiked +31% (1104 -> 1445)"
+      "severity": "high",
+      "message": "TPS spiked +77% (1445 -> 2559)"
     }
   ]
 }
