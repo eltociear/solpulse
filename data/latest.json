@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-19T05:35:42.996415+00:00",
+  "generated_at": "2026-12-19T11:31:29.530234+00:00",
   "network": {
     "epoch": 1118,
-    "absolute_slot": 483287724,
-    "block_height": 461289441,
-    "epoch_progress_pct": 72.16,
-    "slots_remaining": 120276,
-    "tps": 1290.7,
-    "avg_slot_time_s": 0.217,
+    "absolute_slot": 483386203,
+    "block_height": 461387906,
+    "epoch_progress_pct": 94.95,
+    "slots_remaining": 21797,
+    "tps": 1169.3,
+    "avg_slot_time_s": 0.219,
     "health": "ok"
   },
   "validators": {
-    "active": 639,
-    "delinquent": 45,
-    "delinquency_pct": 6.58,
-    "total_active_stake_sol": 412950760.0,
+    "active": 640,
+    "delinquent": 44,
+    "delinquency_pct": 6.43,
+    "total_active_stake_sol": 412950763.0,
     "nakamoto_coefficient": 18,
     "top10_stake_share_pct": 25.15,
     "top_validators": [
@@ -71,81 +71,81 @@
     ]
   },
   "economics": {
-    "sol_price_usd": 60.1,
-    "sol_price_24h_change_pct": 8.38,
-    "sol_market_cap_usd": 35800815763,
-    "sol_volume_24h_usd": 3365191174,
+    "sol_price_usd": 60.08,
+    "sol_price_24h_change_pct": 8.56,
+    "sol_market_cap_usd": 35790063784,
+    "sol_volume_24h_usd": 3508724665,
     "ath_usd": 293.31,
-    "total_supply_sol": 639495509.0,
-    "circulating_supply_sol": 595703288.0,
+    "total_supply_sol": 639495439.0,
+    "circulating_supply_sol": 595703214.0,
     "staking_ratio_pct": 69.3
   },
   "ecosystem": {
-    "tvl_usd": 4088879049.0,
+    "tvl_usd": 4095925513.0,
     "top_protocols": [
       {
         "name": "Maple",
         "category": "Lending",
-        "tvl_usd": 1604186959.0,
-        "change_1d_pct": 7.55
+        "tvl_usd": 1606770711.0,
+        "change_1d_pct": 6.54
       },
       {
         "name": "Jupiter Lend",
         "category": "Lending",
-        "tvl_usd": 916687014.0,
-        "change_1d_pct": 5.09
+        "tvl_usd": 909582575.0,
+        "change_1d_pct": 4.28
       },
       {
         "name": "Kamino Lend",
         "category": "Lending",
-        "tvl_usd": 869720759.0,
-        "change_1d_pct": 1.24
+        "tvl_usd": 872134522.0,
+        "change_1d_pct": 1.41
       },
       {
         "name": "Sanctum Validator LSTs",
         "category": "Liquid Staking",
-        "tvl_usd": 772491741.0,
-        "change_1d_pct": 9.5
+        "tvl_usd": 774401873.0,
+        "change_1d_pct": 10.61
       },
       {
         "name": "Raydium AMM",
         "category": "Dexs",
-        "tvl_usd": 673323981.0,
-        "change_1d_pct": 4.86
+        "tvl_usd": 678228557.0,
+        "change_1d_pct": 6.38
       },
       {
         "name": "Jito Liquid Staking",
         "category": "Liquid Staking",
-        "tvl_usd": 578780282.0,
-        "change_1d_pct": 7.37
+        "tvl_usd": 582385959.0,
+        "change_1d_pct": 9.15
       },
       {
         "name": "Jupiter Perpetual Exchange",
         "category": "Derivatives",
-        "tvl_usd": 544241061.0,
-        "change_1d_pct": 6.68
+        "tvl_usd": 544528338.0,
+        "change_1d_pct": 6.8
       },
       {
         "name": "Binance Staked SOL",
         "category": "Liquid Staking",
-        "tvl_usd": 511657676.0,
-        "change_1d_pct": 7.19
+        "tvl_usd": 513990028.0,
+        "change_1d_pct": 8.89
       },
       {
         "name": "Sentora Curator",
         "category": "Risk Curators",
-        "tvl_usd": 357068120.0,
-        "change_1d_pct": 2.03
+        "tvl_usd": 356996801.0,
+        "change_1d_pct": 2.27
       },
       {
         "name": "Jupiter Staked SOL",
         "category": "Liquid Staking",
-        "tvl_usd": 289706850.0,
-        "change_1d_pct": 8.25
+        "tvl_usd": 291744773.0,
+        "change_1d_pct": 9.17
       }
     ],
-    "stablecoin_mcap_usd": 12507784848.0,
-    "dex_volume_24h_usd": 1071488247.0
+    "stablecoin_mcap_usd": 12497387821.0,
+    "dex_volume_24h_usd": 1014526171.0
   },
   "upcoming": [
     {
@@ -166,14 +166,9 @@
   ],
   "anomalies": [
     {
-      "metric": "TPS",
-      "severity": "medium",
-      "message": "TPS dropped -29% (1824 -> 1291)"
-    },
-    {
       "metric": "SOL_price",
       "severity": "medium",
-      "message": "SOL moved +8.4% in 24h to $60.1"
+      "message": "SOL moved +8.6% in 24h to $60.08"
     }
   ]
 }
