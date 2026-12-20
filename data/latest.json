@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-20T15:03:40.124779+00:00",
+  "generated_at": "2026-12-20T19:27:46.783270+00:00",
   "network": {
     "epoch": 1120,
-    "absolute_slot": 483844537,
-    "block_height": 461846138,
-    "epoch_progress_pct": 1.05,
-    "slots_remaining": 427463,
-    "tps": 1699.5,
-    "avg_slot_time_s": 0.216,
+    "absolute_slot": 483917735,
+    "block_height": 461919324,
+    "epoch_progress_pct": 17.99,
+    "slots_remaining": 354265,
+    "tps": 1861.8,
+    "avg_slot_time_s": 0.217,
     "health": "ok"
   },
   "validators": {
-    "active": 640,
-    "delinquent": 47,
-    "delinquency_pct": 6.84,
-    "total_active_stake_sol": 413074699.0,
+    "active": 641,
+    "delinquent": 46,
+    "delinquency_pct": 6.7,
+    "total_active_stake_sol": 413238428.0,
     "nakamoto_coefficient": 18,
-    "top10_stake_share_pct": 25.23,
+    "top10_stake_share_pct": 25.22,
     "top_validators": [
       {
         "vote_pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
@@ -71,80 +71,80 @@
     ]
   },
   "economics": {
-    "sol_price_usd": 59.94,
-    "sol_price_24h_change_pct": -0.73,
-    "sol_market_cap_usd": 35708438208,
-    "sol_volume_24h_usd": 1854010461,
+    "sol_price_usd": 60.33,
+    "sol_price_24h_change_pct": 0.8,
+    "sol_market_cap_usd": 35952007980,
+    "sol_volume_24h_usd": 1736577311,
     "ath_usd": 293.31,
-    "total_supply_sol": 639616722.0,
-    "circulating_supply_sol": 595913564.0,
+    "total_supply_sol": 639616653.0,
+    "circulating_supply_sol": 595913339.0,
     "staking_ratio_pct": 69.3
   },
   "ecosystem": {
-    "tvl_usd": 4113663106.0,
+    "tvl_usd": 4088427440.0,
     "top_protocols": [
       {
         "name": "Maple",
         "category": "Lending",
-        "tvl_usd": 1599282304.0,
-        "change_1d_pct": -0.62
+        "tvl_usd": 1589442566.0,
+        "change_1d_pct": -0.63
       },
       {
         "name": "Jupiter Lend",
         "category": "Lending",
-        "tvl_usd": 923323930.0,
-        "change_1d_pct": 0.04
+        "tvl_usd": 917269613.0,
+        "change_1d_pct": 0.62
       },
       {
         "name": "Kamino Lend",
         "category": "Lending",
-        "tvl_usd": 875176112.0,
-        "change_1d_pct": 0.28
+        "tvl_usd": 871812457.0,
+        "change_1d_pct": 0.05
       },
       {
         "name": "Sanctum Validator LSTs",
         "category": "Liquid Staking",
-        "tvl_usd": 778952097.0,
-        "change_1d_pct": -0.24
+        "tvl_usd": 778481069.0,
+        "change_1d_pct": 1.57
       },
       {
         "name": "Raydium AMM",
         "category": "Dexs",
-        "tvl_usd": 671723078.0,
-        "change_1d_pct": -0.82
+        "tvl_usd": 670729833.0,
+        "change_1d_pct": -0.99
       },
       {
         "name": "Jito Liquid Staking",
         "category": "Liquid Staking",
-        "tvl_usd": 583785279.0,
-        "change_1d_pct": -0.16
+        "tvl_usd": 588872421.0,
+        "change_1d_pct": 1.76
       },
       {
         "name": "Jupiter Perpetual Exchange",
         "category": "Derivatives",
-        "tvl_usd": 552287188.0,
-        "change_1d_pct": 1.19
+        "tvl_usd": 544627822.0,
+        "change_1d_pct": 0.75
       },
       {
         "name": "Binance Staked SOL",
         "category": "Liquid Staking",
-        "tvl_usd": 525459149.0,
-        "change_1d_pct": 1.48
+        "tvl_usd": 518327068.0,
+        "change_1d_pct": 1.51
       },
       {
         "name": "Sentora Curator",
         "category": "Risk Curators",
-        "tvl_usd": 356393447.0,
-        "change_1d_pct": 0.21
+        "tvl_usd": 356230860.0,
+        "change_1d_pct": 0.19
       },
       {
         "name": "Jupiter Staked SOL",
         "category": "Liquid Staking",
-        "tvl_usd": 297466767.0,
-        "change_1d_pct": 1.38
+        "tvl_usd": 291876241.0,
+        "change_1d_pct": 0.94
       }
     ],
-    "stablecoin_mcap_usd": 12320747849.0,
+    "stablecoin_mcap_usd": 12341921172.0,
     "dex_volume_24h_usd": 855186005.0
   },
   "upcoming": [
@@ -164,11 +164,5 @@
       "status": "mainnet rollout ongoing"
     }
   ],
-  "anomalies": [
-    {
-      "metric": "TPS",
-      "severity": "high",
-      "message": "TPS spiked +51% (1127 -> 1700)"
-    }
-  ]
+  "anomalies": []
 }
