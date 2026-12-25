@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-25T08:37:21.999508+00:00",
+  "generated_at": "2026-12-25T16:15:05.549252+00:00",
   "network": {
     "epoch": 1124,
-    "absolute_slot": 485733061,
-    "block_height": 463733446,
-    "epoch_progress_pct": 38.21,
-    "slots_remaining": 266939,
-    "tps": 1804.5,
-    "avg_slot_time_s": 0.218,
+    "absolute_slot": 485860075,
+    "block_height": 463860332,
+    "epoch_progress_pct": 67.61,
+    "slots_remaining": 139925,
+    "tps": 1497.5,
+    "avg_slot_time_s": 0.217,
     "health": "ok"
   },
   "validators": {
-    "active": 640,
-    "delinquent": 50,
-    "delinquency_pct": 7.25,
-    "total_active_stake_sol": 415936976.0,
+    "active": 641,
+    "delinquent": 49,
+    "delinquency_pct": 7.1,
+    "total_active_stake_sol": 416292501.0,
     "nakamoto_coefficient": 18,
-    "top10_stake_share_pct": 25.2,
+    "top10_stake_share_pct": 25.18,
     "top_validators": [
       {
         "vote_pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
@@ -71,81 +71,81 @@
     ]
   },
   "economics": {
-    "sol_price_usd": 61.83,
-    "sol_price_24h_change_pct": 2.5,
-    "sol_market_cap_usd": 36885003208,
-    "sol_volume_24h_usd": 3003834045,
+    "sol_price_usd": 60.94,
+    "sol_price_24h_change_pct": -1.13,
+    "sol_market_cap_usd": 36356679906,
+    "sol_volume_24h_usd": 2582870494,
     "ath_usd": 293.31,
-    "total_supply_sol": 639857670.0,
-    "circulating_supply_sol": 596582347.0,
-    "staking_ratio_pct": 69.7
+    "total_supply_sol": 639857555.0,
+    "circulating_supply_sol": 596582231.0,
+    "staking_ratio_pct": 69.8
   },
   "ecosystem": {
-    "tvl_usd": 4136085522.0,
+    "tvl_usd": 4140245428.0,
     "top_protocols": [
       {
         "name": "Maple",
         "category": "Lending",
-        "tvl_usd": 1812203126.0,
-        "change_1d_pct": 1.93
+        "tvl_usd": 1807140333.0,
+        "change_1d_pct": 0.89
       },
       {
         "name": "Jupiter Lend",
         "category": "Lending",
-        "tvl_usd": 911749358.0,
-        "change_1d_pct": 0.75
+        "tvl_usd": 913670041.0,
+        "change_1d_pct": 0.62
       },
       {
         "name": "Kamino Lend",
         "category": "Lending",
-        "tvl_usd": 869685803.0,
-        "change_1d_pct": -0.12
+        "tvl_usd": 871766257.0,
+        "change_1d_pct": -0.17
       },
       {
         "name": "Sanctum Validator LSTs",
         "category": "Liquid Staking",
-        "tvl_usd": 787406271.0,
-        "change_1d_pct": 1.82
+        "tvl_usd": 775199843.0,
+        "change_1d_pct": -3.38
       },
       {
         "name": "Raydium AMM",
         "category": "Dexs",
-        "tvl_usd": 688873984.0,
-        "change_1d_pct": 3.54
+        "tvl_usd": 693820053.0,
+        "change_1d_pct": 2.27
       },
       {
         "name": "Jito Liquid Staking",
         "category": "Liquid Staking",
-        "tvl_usd": 598867307.0,
-        "change_1d_pct": 2.55
+        "tvl_usd": 598319697.0,
+        "change_1d_pct": 1.08
       },
       {
         "name": "Jupiter Perpetual Exchange",
         "category": "Derivatives",
-        "tvl_usd": 564519168.0,
-        "change_1d_pct": 2.63
+        "tvl_usd": 564509509.0,
+        "change_1d_pct": 1.48
       },
       {
         "name": "Binance Staked SOL",
         "category": "Liquid Staking",
-        "tvl_usd": 533839446.0,
-        "change_1d_pct": 4.08
+        "tvl_usd": 527004941.0,
+        "change_1d_pct": 1.05
       },
       {
         "name": "Sentora Curator",
         "category": "Risk Curators",
-        "tvl_usd": 357736130.0,
-        "change_1d_pct": 1.14
+        "tvl_usd": 357998281.0,
+        "change_1d_pct": 0.84
       },
       {
         "name": "Jupiter Staked SOL",
         "category": "Liquid Staking",
-        "tvl_usd": 298326959.0,
-        "change_1d_pct": 3.97
+        "tvl_usd": 294798212.0,
+        "change_1d_pct": -0.05
       }
     ],
-    "stablecoin_mcap_usd": 12287801235.0,
-    "dex_volume_24h_usd": 1385873471.0
+    "stablecoin_mcap_usd": 12269730268.0,
+    "dex_volume_24h_usd": 1415097489.0
   },
   "upcoming": [
     {
