@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-25T16:15:05.549252+00:00",
+  "generated_at": "2026-12-25T21:26:24.289972+00:00",
   "network": {
     "epoch": 1124,
-    "absolute_slot": 485860075,
-    "block_height": 463860332,
-    "epoch_progress_pct": 67.61,
-    "slots_remaining": 139925,
-    "tps": 1497.5,
-    "avg_slot_time_s": 0.217,
+    "absolute_slot": 485946461,
+    "block_height": 463946618,
+    "epoch_progress_pct": 87.61,
+    "slots_remaining": 53539,
+    "tps": 2196.8,
+    "avg_slot_time_s": 0.213,
     "health": "ok"
   },
   "validators": {
-    "active": 641,
-    "delinquent": 49,
-    "delinquency_pct": 7.1,
-    "total_active_stake_sol": 416292501.0,
+    "active": 637,
+    "delinquent": 53,
+    "delinquency_pct": 7.68,
+    "total_active_stake_sol": 416292444.0,
     "nakamoto_coefficient": 18,
     "top10_stake_share_pct": 25.18,
     "top_validators": [
@@ -72,79 +72,79 @@
   },
   "economics": {
     "sol_price_usd": 60.94,
-    "sol_price_24h_change_pct": -1.13,
-    "sol_market_cap_usd": 36356679906,
-    "sol_volume_24h_usd": 2582870494,
+    "sol_price_24h_change_pct": 1.33,
+    "sol_market_cap_usd": 36354002101,
+    "sol_volume_24h_usd": 2034992788,
     "ath_usd": 293.31,
-    "total_supply_sol": 639857555.0,
-    "circulating_supply_sol": 596582231.0,
+    "total_supply_sol": 639857463.0,
+    "circulating_supply_sol": 596582139.0,
     "staking_ratio_pct": 69.8
   },
   "ecosystem": {
-    "tvl_usd": 4140245428.0,
+    "tvl_usd": 4109863064.0,
     "top_protocols": [
       {
         "name": "Maple",
         "category": "Lending",
-        "tvl_usd": 1807140333.0,
-        "change_1d_pct": 0.89
+        "tvl_usd": 1809740352.0,
+        "change_1d_pct": 1.28
       },
       {
         "name": "Jupiter Lend",
         "category": "Lending",
-        "tvl_usd": 913670041.0,
-        "change_1d_pct": 0.62
+        "tvl_usd": 906110973.0,
+        "change_1d_pct": 1.47
       },
       {
         "name": "Kamino Lend",
         "category": "Lending",
-        "tvl_usd": 871766257.0,
-        "change_1d_pct": -0.17
+        "tvl_usd": 865913457.0,
+        "change_1d_pct": 0.68
       },
       {
         "name": "Sanctum Validator LSTs",
         "category": "Liquid Staking",
-        "tvl_usd": 775199843.0,
-        "change_1d_pct": -3.38
+        "tvl_usd": 776365325.0,
+        "change_1d_pct": 2.14
       },
       {
         "name": "Raydium AMM",
         "category": "Dexs",
-        "tvl_usd": 693820053.0,
-        "change_1d_pct": 2.27
+        "tvl_usd": 683554686.0,
+        "change_1d_pct": -0.92
       },
       {
         "name": "Jito Liquid Staking",
         "category": "Liquid Staking",
-        "tvl_usd": 598319697.0,
-        "change_1d_pct": 1.08
+        "tvl_usd": 594068388.0,
+        "change_1d_pct": 1.2
       },
       {
         "name": "Jupiter Perpetual Exchange",
         "category": "Derivatives",
-        "tvl_usd": 564509509.0,
-        "change_1d_pct": 1.48
+        "tvl_usd": 560977703.0,
+        "change_1d_pct": 1.41
       },
       {
         "name": "Binance Staked SOL",
         "category": "Liquid Staking",
-        "tvl_usd": 527004941.0,
-        "change_1d_pct": 1.05
+        "tvl_usd": 525761498.0,
+        "change_1d_pct": 2.11
       },
       {
         "name": "Sentora Curator",
         "category": "Risk Curators",
-        "tvl_usd": 357998281.0,
-        "change_1d_pct": 0.84
+        "tvl_usd": 358255726.0,
+        "change_1d_pct": 0.4
       },
       {
         "name": "Jupiter Staked SOL",
         "category": "Liquid Staking",
-        "tvl_usd": 294798212.0,
-        "change_1d_pct": -0.05
+        "tvl_usd": 294734918.0,
+        "change_1d_pct": 1.84
       }
     ],
-    "stablecoin_mcap_usd": 12269730268.0,
+    "stablecoin_mcap_usd": 12263324139.0,
     "dex_volume_24h_usd": 1415097489.0
   },
   "upcoming": [
@@ -164,5 +164,11 @@
       "status": "mainnet rollout ongoing"
     }
   ],
-  "anomalies": []
+  "anomalies": [
+    {
+      "metric": "TPS",
+      "severity": "high",
+      "message": "TPS spiked +47% (1498 -> 2197)"
+    }
+  ]
 }
