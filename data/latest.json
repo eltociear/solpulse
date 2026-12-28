@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-28T07:44:49.444403+00:00",
+  "generated_at": "2026-12-28T18:36:21.528294+00:00",
   "network": {
     "epoch": 1127,
-    "absolute_slot": 486917658,
-    "block_height": 464916775,
-    "epoch_progress_pct": 12.42,
-    "slots_remaining": 378342,
-    "tps": 1765.6,
-    "avg_slot_time_s": 0.217,
+    "absolute_slot": 487098143,
+    "block_height": 465097239,
+    "epoch_progress_pct": 54.2,
+    "slots_remaining": 197857,
+    "tps": 2179.3,
+    "avg_slot_time_s": 0.215,
     "health": "ok"
   },
   "validators": {
-    "active": 637,
-    "delinquent": 56,
-    "delinquency_pct": 8.08,
-    "total_active_stake_sol": 416522861.0,
+    "active": 639,
+    "delinquent": 54,
+    "delinquency_pct": 7.79,
+    "total_active_stake_sol": 416752715.0,
     "nakamoto_coefficient": 18,
-    "top10_stake_share_pct": 25.23,
+    "top10_stake_share_pct": 25.21,
     "top_validators": [
       {
         "vote_pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
@@ -71,81 +71,81 @@
     ]
   },
   "economics": {
-    "sol_price_usd": 58.21,
-    "sol_price_24h_change_pct": -3.47,
-    "sol_market_cap_usd": 34736400829,
-    "sol_volume_24h_usd": 1544350883,
+    "sol_price_usd": 59.17,
+    "sol_price_24h_change_pct": -2.97,
+    "sol_market_cap_usd": 35311166985,
+    "sol_volume_24h_usd": 1647933976,
     "ath_usd": 293.31,
-    "total_supply_sol": 640038197.0,
-    "circulating_supply_sol": 596746586.0,
+    "total_supply_sol": 640037994.0,
+    "circulating_supply_sol": 596746382.0,
     "staking_ratio_pct": 69.8
   },
   "ecosystem": {
-    "tvl_usd": 4058639652.0,
+    "tvl_usd": 4056605120.0,
     "top_protocols": [
       {
         "name": "Maple",
         "category": "Lending",
-        "tvl_usd": 1791062119.0,
-        "change_1d_pct": -0.86
+        "tvl_usd": 1792642470.0,
+        "change_1d_pct": -1.13
       },
       {
         "name": "Jupiter Lend",
         "category": "Lending",
-        "tvl_usd": 905229437.0,
-        "change_1d_pct": -0.36
+        "tvl_usd": 910722389.0,
+        "change_1d_pct": -0.72
       },
       {
         "name": "Kamino Lend",
         "category": "Lending",
-        "tvl_usd": 858818336.0,
-        "change_1d_pct": -0.13
+        "tvl_usd": 852755678.0,
+        "change_1d_pct": -1.38
       },
       {
         "name": "Sanctum Validator LSTs",
         "category": "Liquid Staking",
-        "tvl_usd": 756746236.0,
-        "change_1d_pct": -1.06
+        "tvl_usd": 758423372.0,
+        "change_1d_pct": -2.03
       },
       {
         "name": "Raydium AMM",
         "category": "Dexs",
-        "tvl_usd": 666256521.0,
-        "change_1d_pct": -0.42
+        "tvl_usd": 663675554.0,
+        "change_1d_pct": -2.92
       },
       {
         "name": "Jito Liquid Staking",
         "category": "Liquid Staking",
-        "tvl_usd": 574629267.0,
-        "change_1d_pct": -1.71
+        "tvl_usd": 575972450.0,
+        "change_1d_pct": -2.49
       },
       {
         "name": "Jupiter Perpetual Exchange",
         "category": "Derivatives",
-        "tvl_usd": 548071473.0,
-        "change_1d_pct": -0.86
+        "tvl_usd": 547598612.0,
+        "change_1d_pct": -2.1
       },
       {
         "name": "Binance Staked SOL",
         "category": "Liquid Staking",
-        "tvl_usd": 522657689.0,
-        "change_1d_pct": 0.48
+        "tvl_usd": 523362025.0,
+        "change_1d_pct": -1.23
       },
       {
         "name": "Sentora Curator",
         "category": "Risk Curators",
-        "tvl_usd": 358690235.0,
-        "change_1d_pct": -0.48
+        "tvl_usd": 358309477.0,
+        "change_1d_pct": -0.35
       },
       {
         "name": "Jupiter Staked SOL",
         "category": "Liquid Staking",
-        "tvl_usd": 287268518.0,
-        "change_1d_pct": -1.11
+        "tvl_usd": 291286132.0,
+        "change_1d_pct": -0.99
       }
     ],
-    "stablecoin_mcap_usd": 12300860362.0,
-    "dex_volume_24h_usd": 767681214.0
+    "stablecoin_mcap_usd": 12231870677.0,
+    "dex_volume_24h_usd": 806949254.0
   },
   "upcoming": [
     {
