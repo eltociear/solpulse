@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-29T17:43:55.161767+00:00",
+  "generated_at": "2026-12-29T23:08:02.456217+00:00",
   "network": {
     "epoch": 1128,
-    "absolute_slot": 487482362,
-    "block_height": 465481376,
-    "epoch_progress_pct": 43.14,
-    "slots_remaining": 245638,
-    "tps": 3511.1,
+    "absolute_slot": 487572021,
+    "block_height": 465571009,
+    "epoch_progress_pct": 63.89,
+    "slots_remaining": 155979,
+    "tps": 2180.5,
     "avg_slot_time_s": 0.216,
     "health": "ok"
   },
   "validators": {
-    "active": 637,
-    "delinquent": 56,
-    "delinquency_pct": 8.08,
-    "total_active_stake_sol": 416276606.0,
+    "active": 636,
+    "delinquent": 57,
+    "delinquency_pct": 8.23,
+    "total_active_stake_sol": 416188959.0,
     "nakamoto_coefficient": 18,
     "top10_stake_share_pct": 25.34,
     "top_validators": [
@@ -71,80 +71,80 @@
     ]
   },
   "economics": {
-    "sol_price_usd": 59.48,
-    "sol_price_24h_change_pct": 0.78,
-    "sol_market_cap_usd": 35500449713,
-    "sol_volume_24h_usd": 1350372324,
+    "sol_price_usd": 59.49,
+    "sol_price_24h_change_pct": -0.03,
+    "sol_market_cap_usd": 35501099032,
+    "sol_volume_24h_usd": 1312994275,
     "ath_usd": 293.31,
-    "total_supply_sol": 640098157.0,
-    "circulating_supply_sol": 596801037.0,
-    "staking_ratio_pct": 69.8
+    "total_supply_sol": 640098008.0,
+    "circulating_supply_sol": 596800885.0,
+    "staking_ratio_pct": 69.7
   },
   "ecosystem": {
-    "tvl_usd": 4081782666.0,
+    "tvl_usd": 4098477617.0,
     "top_protocols": [
       {
         "name": "Maple",
         "category": "Lending",
-        "tvl_usd": 1785965037.0,
-        "change_1d_pct": -0.17
+        "tvl_usd": 1784056979.0,
+        "change_1d_pct": -0.4
       },
       {
         "name": "Jupiter Lend",
         "category": "Lending",
-        "tvl_usd": 924630688.0,
-        "change_1d_pct": 1.63
+        "tvl_usd": 947002697.0,
+        "change_1d_pct": 3.63
       },
       {
         "name": "Kamino Lend",
         "category": "Lending",
-        "tvl_usd": 855503699.0,
-        "change_1d_pct": 0.42
+        "tvl_usd": 857780980.0,
+        "change_1d_pct": 0.37
       },
       {
         "name": "Sanctum Validator LSTs",
         "category": "Liquid Staking",
-        "tvl_usd": 757030282.0,
-        "change_1d_pct": -0.26
+        "tvl_usd": 757526545.0,
+        "change_1d_pct": -0.68
       },
       {
         "name": "Raydium AMM",
         "category": "Dexs",
-        "tvl_usd": 668142482.0,
-        "change_1d_pct": 1.02
+        "tvl_usd": 669287693.0,
+        "change_1d_pct": 0.23
       },
       {
         "name": "Jito Liquid Staking",
         "category": "Liquid Staking",
-        "tvl_usd": 581204615.0,
-        "change_1d_pct": 0.86
+        "tvl_usd": 582518217.0,
+        "change_1d_pct": 0.59
       },
       {
         "name": "Jupiter Perpetual Exchange",
         "category": "Derivatives",
-        "tvl_usd": 548653156.0,
-        "change_1d_pct": 0.46
+        "tvl_usd": 545124661.0,
+        "change_1d_pct": -0.73
       },
       {
         "name": "Binance Staked SOL",
         "category": "Liquid Staking",
-        "tvl_usd": 525942212.0,
-        "change_1d_pct": 1.11
+        "tvl_usd": 520707796.0,
+        "change_1d_pct": -1.13
       },
       {
         "name": "Sentora Curator",
         "category": "Risk Curators",
-        "tvl_usd": 357904271.0,
-        "change_1d_pct": 0.14
+        "tvl_usd": 358258046.0,
+        "change_1d_pct": 0.11
       },
       {
         "name": "Huma",
         "category": "RWA",
-        "tvl_usd": 287871404.0,
-        "change_1d_pct": 0.0
+        "tvl_usd": 287944401.0,
+        "change_1d_pct": 0.02
       }
     ],
-    "stablecoin_mcap_usd": 12486110873.0,
+    "stablecoin_mcap_usd": 12480237297.0,
     "dex_volume_24h_usd": 1209024543.0
   },
   "upcoming": [
@@ -167,8 +167,8 @@
   "anomalies": [
     {
       "metric": "TPS",
-      "severity": "high",
-      "message": "TPS spiked +123% (1574 -> 3511)"
+      "severity": "medium",
+      "message": "TPS dropped -38% (3511 -> 2180)"
     }
   ]
 }
