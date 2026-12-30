@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T23:08:02.456217+00:00",
+  "generated_at": "2026-12-30T03:38:17.215449+00:00",
   "network": {
     "epoch": 1128,
-    "absolute_slot": 487572021,
-    "block_height": 465571009,
-    "epoch_progress_pct": 63.89,
-    "slots_remaining": 155979,
-    "tps": 2180.5,
-    "avg_slot_time_s": 0.216,
+    "absolute_slot": 487647001,
+    "block_height": 465645945,
+    "epoch_progress_pct": 81.25,
+    "slots_remaining": 80999,
+    "tps": 2195.2,
+    "avg_slot_time_s": 0.219,
     "health": "ok"
   },
   "validators": {
@@ -71,41 +71,41 @@
     ]
   },
   "economics": {
-    "sol_price_usd": 59.49,
-    "sol_price_24h_change_pct": -0.03,
-    "sol_market_cap_usd": 35501099032,
-    "sol_volume_24h_usd": 1312994275,
+    "sol_price_usd": 59.21,
+    "sol_price_24h_change_pct": -1.57,
+    "sol_market_cap_usd": 35327772531,
+    "sol_volume_24h_usd": 1276281055,
     "ath_usd": 293.31,
-    "total_supply_sol": 640098008.0,
-    "circulating_supply_sol": 596800885.0,
+    "total_supply_sol": 640097907.0,
+    "circulating_supply_sol": 596800839.0,
     "staking_ratio_pct": 69.7
   },
   "ecosystem": {
-    "tvl_usd": 4098477617.0,
+    "tvl_usd": 4107882605.0,
     "top_protocols": [
       {
         "name": "Maple",
         "category": "Lending",
-        "tvl_usd": 1784056979.0,
-        "change_1d_pct": -0.4
+        "tvl_usd": 1788274415.0,
+        "change_1d_pct": -0.51
       },
       {
         "name": "Jupiter Lend",
         "category": "Lending",
-        "tvl_usd": 947002697.0,
-        "change_1d_pct": 3.63
+        "tvl_usd": 948585622.0,
+        "change_1d_pct": 3.29
       },
       {
         "name": "Kamino Lend",
         "category": "Lending",
-        "tvl_usd": 857780980.0,
-        "change_1d_pct": 0.37
+        "tvl_usd": 857936133.0,
+        "change_1d_pct": -0.13
       },
       {
         "name": "Sanctum Validator LSTs",
         "category": "Liquid Staking",
-        "tvl_usd": 757526545.0,
-        "change_1d_pct": -0.68
+        "tvl_usd": 753500789.0,
+        "change_1d_pct": -1.98
       },
       {
         "name": "Raydium AMM",
@@ -116,36 +116,36 @@
       {
         "name": "Jito Liquid Staking",
         "category": "Liquid Staking",
-        "tvl_usd": 582518217.0,
-        "change_1d_pct": 0.59
+        "tvl_usd": 579465217.0,
+        "change_1d_pct": -0.78
       },
       {
         "name": "Jupiter Perpetual Exchange",
         "category": "Derivatives",
-        "tvl_usd": 545124661.0,
-        "change_1d_pct": -0.73
+        "tvl_usd": 547296687.0,
+        "change_1d_pct": -0.82
       },
       {
         "name": "Binance Staked SOL",
         "category": "Liquid Staking",
-        "tvl_usd": 520707796.0,
-        "change_1d_pct": -1.13
+        "tvl_usd": 523982866.0,
+        "change_1d_pct": -0.97
       },
       {
         "name": "Sentora Curator",
         "category": "Risk Curators",
-        "tvl_usd": 358258046.0,
-        "change_1d_pct": 0.11
+        "tvl_usd": 358492150.0,
+        "change_1d_pct": 0.02
       },
       {
         "name": "Huma",
         "category": "RWA",
-        "tvl_usd": 287944401.0,
-        "change_1d_pct": 0.02
+        "tvl_usd": 286614231.0,
+        "change_1d_pct": -0.2
       }
     ],
-    "stablecoin_mcap_usd": 12480237297.0,
-    "dex_volume_24h_usd": 1209024543.0
+    "stablecoin_mcap_usd": 12379655368.0,
+    "dex_volume_24h_usd": 1116409375.0
   },
   "upcoming": [
     {
@@ -164,11 +164,5 @@
       "status": "mainnet rollout ongoing"
     }
   ],
-  "anomalies": [
-    {
-      "metric": "TPS",
-      "severity": "medium",
-      "message": "TPS dropped -38% (3511 -> 2180)"
-    }
-  ]
+  "anomalies": []
 }
